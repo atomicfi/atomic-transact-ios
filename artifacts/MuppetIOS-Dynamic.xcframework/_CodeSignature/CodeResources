@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Info.plist</key>
 		<data>
-		USm8JYKoZSJpsLsGIidWk462CSg=
+		JXO89ZU90zBlMz+ag47uaUDF0Pg=
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64e-apple-ios.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64e-apple-ios.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/MuppetIOS</key>
 		<data>
-		bHgs2ju54+yNkCU1SxiM2DhBvFU=
+		quC/wRZX9VaGm007p4mnApQRfwc=
 		</data>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Info.plist</key>
 		<data>
-		gQtA+TWBLv8s6V43k7hV107NE80=
+		7+/CzZqD6Vac6/NkD0R+1c2kUQY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		J8wgsLr/eQFGuvnbCxMTQb8yv18=
+		5kvHbS6Nk16WEb601jAzMj0QviU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/MuppetIOS</key>
 		<data>
-		ROEVxppfrox5k6Z18DtI5BaYbcU=
+		nebdDLxygjNx4hJxYlBecjHEN3s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -94,7 +94,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		c4yvPoMdET5SZWzGtBqmxIbju2I=
+		kDdgS0XsssRx53JPuqPs6pfa5DI=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -103,14 +103,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6RS4py5FV0wWFSGGZSS+lCFIyRb7rTLTVWSan8gx9R0=
+			I5quhKn9UGQDAvN1tVRbbtn7YLzgZ/JqedpkoJyTxWc=
 			</data>
 		</dict>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -138,7 +138,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64e-apple-ios.private.swiftinterface</key>
@@ -166,7 +166,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LGQ/YAmYlKBnMhPktTEMhoI+k/ogjHLKkES3cSV/jf0=
+			hZXa/DNOs3hdAl7nACX3GuV52SQWBy2PMSvymQtFUhg=
 			</data>
 		</dict>
 		<key>ios-arm64_arm64e/MuppetIOS.framework/PrivacyInfo.xcprivacy</key>
@@ -180,14 +180,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CQ0Mdst8KrxcGqATftYQ0QhXDj1tdiQuOKu5d824EfI=
+			OWB62Wmq+bCkfRk/Chhq74qWUDoLPFr9asWBa12xs3o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -215,7 +215,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7hMooz5R92HrS7xFCLdOfFbI/iQkIbzqRLyjyyMd+c=
+			3RJMA7SUi15nTBsfjnxbxaaS/tWbGSSnM20KwGz9O9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/Modules/MuppetIOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -243,7 +243,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FfY5ceseGdcfHs5lkXVYK1bFxq0TqDQS+ncH+X6ZeLM=
+			D/AjrHZWFbIlzlQxAYH3bJXEtL3Oo/yrrvC/azlitMA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MuppetIOS.framework/PrivacyInfo.xcprivacy</key>
@@ -257,7 +257,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MN/fiTaUskzyW/NYbUUJQNIyyICnsKem6j1ADllguDQ=
+			6af83lmZs3nYCDVEwFLU8CI7Tfk3dbRybgLv73HV/i0=
 			</data>
 		</dict>
 	</dict>
